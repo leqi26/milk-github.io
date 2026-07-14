@@ -1,1 +1,1 @@
-# milk-github.io
+# milk
